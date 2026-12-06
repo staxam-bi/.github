@@ -6,6 +6,8 @@ This repository holds organization-wide branding assets, community health files,
 | --- | --- |
 | `profile/README.md` | Public GitHub Organization landing profile (English & Arabic) |
 | `profile/assets/staxam-mark.svg` | Official STAXAM brand mark |
+| `profile/assets/rankora-icon.png` | Official STAXAM - Rankora product icon (`300x300`) |
+| `profile/assets/bi-components-icon.png` | Canonical STAXAM BI Components product icon (`300x300`) |
 | `SECURITY.md` | Security vulnerability and confidential-data reporting instructions |
 | `SUPPORT.md` | Public vs private support routing and maintainer triage responsibility |
 | `CODE_OF_CONDUCT.md` | Community conduct and public data-safety expectations |
