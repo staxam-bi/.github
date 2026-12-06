@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: STAXAM Official Support & Documentation
+    url: https://staxam.com/support/
+    about: Check setup guides, troubleshooting, and product documentation before opening an issue.
+  - name: Confidential Support or Security Report (support@staxam.com via staxam.com/contact)
+    url: https://staxam.com/contact/
+    about: Never post credentials, PBIX files, tenant IDs, or private report data publicly. Email support@staxam.com instead.
